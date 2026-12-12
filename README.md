@@ -49,6 +49,7 @@ All original work by the author in this repository:
 ### What is NOT covered by the MIT license
 - **Unreal Engine** and engine-provided content: governed by the [Unreal Engine EULA](https://www.unrealengine.com/en-US/eula/unreal).
 - **Fab / Quixel Megascans / Quixel Megaplants / Ultra Dynamic Sky / other Fab packs:** governed by the [Fab Standard License](https://www.fab.com/eula). They are **not included** in this repository (see `.gitignore`); you must obtain them yourself. Full list with links: [`FAB-ASSETS.md`](FAB-ASSETS.md).
+- **Water Materials / Wooden House:** governed by the [CC-BY 4.0 License] (https://creativecommons.org/licenses/by/4.0/). They are **not included** in this repository (see `.gitignore`); you must obtain them yourself. Full list with links: [`FAB-ASSETS.md`](FAB-ASSETS.md).
 - **NVIDIA DLSS / Streamline** plugins and SDKs: governed by NVIDIA's licenses; not included.
 - **NuGet / .NET dependencies:** their own open-source licenses (MIT / Apache-2.0).
 
