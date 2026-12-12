@@ -1,0 +1,118 @@
+UnrealCycling — Third-Party Licenses and Attributions
+=====================================================
+
+Original source code and documentation in this repository are licensed under
+the MIT License (see LICENSE).
+
+This repository does NOT redistribute third-party engine binaries, Fab /
+Quixel / Marketplace asset packs, or proprietary GPU SDKs. Users building or
+running the Unreal Engine project must obtain those third-party components
+directly from their respective providers under their own license terms.
+
+-------------------------------------------------------------------------------
+1. Unreal Engine 5.9 (Epic Games, Inc.)
+-------------------------------------------------------------------------------
+UnrealCycling uses Unreal Engine 5.9. Unreal® is a trademark or registered
+trademark of Epic Games, Inc. in the United States of America and elsewhere.
+"Unreal" and the Circle-U logo are trademarks or registered trademarks of Epic
+Games, Inc. in the United States and elsewhere.
+
+License: Unreal Engine End User License Agreement (EULA)
+https://www.unrealengine.com/en-US/eula/unreal
+
+-------------------------------------------------------------------------------
+2. Quixel Megascans & Quixel Megaplants (Epic Games / Quixel via Fab)
+-------------------------------------------------------------------------------
+Forest vegetation (Megaplants / Procedural Vegetation Editor graphs), 3D props,
+ground foliage, and landscape surfaces are referenced by asset path from
+Quixel Megascans and Quixel Megaplants on Fab. Raw Quixel assets are excluded
+from this repository (.gitignore) and must be downloaded separately from Fab.
+See FAB-ASSETS.md for the complete list of individual assets and links.
+
+License: Fab Standard License
+https://www.fab.com/eula
+
+-------------------------------------------------------------------------------
+3. Ultra Dynamic Sky & Weather (Everett Gunther via Fab)
+-------------------------------------------------------------------------------
+Dynamic sky, volumetric clouds, time-of-day lighting, and localized weather
+(Nebelwald rain zone) integrate with Ultra Dynamic Sky (paid Fab asset pack).
+Ultra Dynamic Sky assets (including its forest wind/birds/creek/rain audio
+loops used by CyclingAudioComponent) are excluded from this repository and must
+be purchased and installed separately from Fab.
+
+License: Fab Standard License
+https://www.fab.com/eula
+
+-------------------------------------------------------------------------------
+4. Water Materials & Third-Party Fab 3D Packs
+-------------------------------------------------------------------------------
+- Water Materials (Fab) — used for stylized/realistic water material references
+  alongside Unreal Engine's built-in Water plugin. Excluded from this repo.
+- Wooden House ("House in the Woods", Fab) — used for the Forsthütte alpine
+  shelter landmark. Excluded from this repo.
+
+License: Fab Standard License
+https://www.fab.com/eula
+
+-------------------------------------------------------------------------------
+5. NVIDIA DLSS 4.5, Streamline (DLSS-G / Reflex), NIS & Optional DLSS 5 NR
+-------------------------------------------------------------------------------
+UnrealCycling.uproject references the official NVIDIA DLSS / Streamline
+Unreal Engine plugins (DLSS, StreamlineDLSSG, StreamlineReflex, NIS,
+DLSSMoviePipelineSupport) and optionally integrates with DLSS 5 Neural
+Rendering (DLSS5ForUE5). NVIDIA SDK binaries and plugins are NOT redistributed
+in this repository; install them from NVIDIA Developer / Fab under NVIDIA's
+terms.
+
+NVIDIA, GeForce, RTX, and DLSS are trademarks or registered trademarks of
+NVIDIA Corporation.
+
+License: NVIDIA DLSS SDK License / Streamline SDK License
+https://developer.nvidia.com/rtx/dlss/get-started
+
+-------------------------------------------------------------------------------
+6. .NET 11 & NuGet Packages (C# BLE-to-UDP Bridge & Tests)
+-------------------------------------------------------------------------------
+The C# BLE-to-UDP bridge (bridge/) and spike (spikes/KickrSpike/) restore the
+following open-source packages from NuGet at build time:
+
+- .NET Runtime / SDK (Microsoft Corporation)
+  License: MIT License
+  https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
+
+- Microsoft.Windows.CsWinRT (Microsoft Corporation)
+  License: MIT License
+  https://github.com/microsoft/CsWinRT/blob/master/LICENSE
+
+- Microsoft.NET.Test.Sdk (Microsoft Corporation)
+  License: MIT License
+  https://github.com/microsoft/vstest/blob/main/LICENSE
+
+- xUnit.net (xunit, xunit.runner.visualstudio) (.NET Foundation and Contributors)
+  License: Apache License 2.0
+  https://github.com/xunit/xunit/blob/main/LICENSE
+
+-------------------------------------------------------------------------------
+7. Bluetooth SIG Fitness Machine Service (FTMS) Specification
+-------------------------------------------------------------------------------
+The pure FTMS parser/encoder library (bridge/src/UnrealCycling.Ftms) is a
+clean-room implementation of the publicly published Bluetooth SIG Fitness
+Machine Service (FTMS) v1.0 GATT specification (UUID 0x1826).
+
+https://www.bluetooth.com/specifications/specs/fitness-machine-service-1-0/
+
+Wahoo and KICKR are trademarks of Wahoo Fitness LLC. This project is an
+independent open-source project and is not affiliated with or endorsed by
+Wahoo Fitness LLC.
+
+-------------------------------------------------------------------------------
+8. FFmpeg (Optional External CLI Tool)
+-------------------------------------------------------------------------------
+The optional -CaptureHDR10Out command-line mode in CyclingRiderPawn pipes raw
+video frames to an external ffmpeg executable (defaulting to `ffmpeg` on PATH,
+or overridden via -CaptureFFmpegPath=...). FFmpeg is NOT included or
+redistributed in this repository.
+
+License: LGPL v2.1+ / GPL v2+ (depending on user-installed build)
+https://ffmpeg.org/legal.html
