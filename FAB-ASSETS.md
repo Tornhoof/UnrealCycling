@@ -21,9 +21,9 @@ Install the packs below into `unreal/UnrealCycling/Content/` (via the Fab plugin
 
 | Pack | Target Folder | Cost | Fab Link |
 | --- | --- | --- | --- |
-| **Ultra Dynamic Sky** (Everett Gunther) | `Content/UltraDynamicSky/` | Paid | [Ultra Dynamic Sky on Fab](https://www.fab.com/search?q=Ultra+Dynamic+Sky+Everett+Gunther) — also supplies the forest wind, birds, creek and rain audio loops used by `CyclingAudioComponent` |
-| **Water Materials** | `Content/WaterMaterials/` | Free / Fab | [Water Materials on Fab](https://www.fab.com/search?q=Water+Materials+Unreal) |
-| **Wooden House ("House in the Woods")** | `Content/Fab/Wooden_House/` | Fab | [Wooden House on Fab](https://www.fab.com/search?q=Wooden+House+House+in+the+Woods) |
+| **Ultra Dynamic Sky** (Everett Gunther) | `Content/UltraDynamicSky/` | Paid | [Ultra Dynamic Sky on Fab](https://www.fab.com/listings/84fda27a-c79f-49c9-8458-82401fb37cfb) — also supplies the forest wind, birds, creek and rain audio loops used by `CyclingAudioComponent` |
+| **Water Materials** | `Content/WaterMaterials/` | Free / Fab | [Water Materials on Fab](https://www.fab.com/listings/063155ea-d9d2-4f29-b09f-33270b0bc861) or https://www.fab.com/search?q=Water+Materials+Unreal |
+| **Wooden House ("House in the Woods")** | `Content/Fab/Wooden_House/` | Fab | [Wooden House on Fab](https://www.fab.com/listings/2a0dd0d8-933d-4b3b-be36-073149b0b3d6) or https://www.fab.com/search?q=Wooden+House+House+in+the+Woods | 
 
 ---
 

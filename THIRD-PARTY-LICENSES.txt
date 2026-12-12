@@ -47,13 +47,14 @@ https://www.fab.com/eula
 -------------------------------------------------------------------------------
 4. Water Materials & Third-Party Fab 3D Packs
 -------------------------------------------------------------------------------
-- Water Materials (Fab) — used for stylized/realistic water material references
-  alongside Unreal Engine's built-in Water plugin. Excluded from this repo.
-- Wooden House ("House in the Woods", Fab) — used for the Forsthütte alpine
-  shelter landmark. Excluded from this repo.
+- Water Materials (Fab) by tharlevfx from https://www.fab.com/listings/063155ea-d9d2-4f29-b09f-33270b0bc861 or https://www.fab.com/search?q=Water+Materials+Unreal under CC-BY 4.0 — used for stylized/realistic water material references
+  alongside Unreal Engine's built-in Water plugin. Excluded from this repo. 
+  
+- Wooden House ("House in the Woods", Fab) by Helindu.Art from https://www.fab.com/listings/2a0dd0d8-933d-4b3b-be36-073149b0b3d6 or https://www.fab.com/search?q=Wooden+House+House+in+the+Woods under CC-BY 4.0 — used for the Forsthütte alpine
+  shelter landmark. Excluded from this repo. 
 
-License: Fab Standard License
-https://www.fab.com/eula
+License: CC-BY 4.0
+https://creativecommons.org/licenses/by/4.0/
 
 -------------------------------------------------------------------------------
 5. NVIDIA DLSS 4.5, Streamline (DLSS-G / Reflex), NIS & Optional DLSS 5 NR
